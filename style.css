@@ -313,6 +313,11 @@ footer {
 	transform: rotate(-15deg);
 	padding-top: 2vw;
 }
+#introtext .column p {
+	line-height: 2.5vw;
+	margin-top: 4vw;
+	font-size: 1.5vw;
+}
 #homeimage {
 	background-image: url("imgs/background_image_trees.jpg");
 	background-size: cover;
